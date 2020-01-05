@@ -3,7 +3,7 @@ These are the steps to follow to install the FRC 2020 development environment.
 Components:
 * [Git for Windows](#git-for-windows)
 * [TortoiseGit](#tortoisegit)
-* [FRC Update Suite (National Instrument Software)](#frc-update-suite-national-instrument-software) (2019)
+* [NI FRC 2020 Game Tools)](#ni-FRC-2020-Game-Tools)
 * [Development tools](#development-tools) for Java and C++
 * [Vendor Libraries](#vendor-libraries)
 * [Building robot code](#building-robot-code)
@@ -60,47 +60,47 @@ Email: programming@eaglerobotics.com <br/>
 NOTE: being edited from here down...
 
 
+#ni-FRC-2020-Game-Tools
 
-1. Install "ni-frc-2020-game-tools_19.0_online.exe" 
+Install "ni-frc-2020-game-tools_19.0_online.exe" 
 
-1a. DO NOT move, be careful to copy "ni-frc-2020-game-tools_19.0_online.exe" from Google Drive "Downloads/2020/" folder 
-to local download folder.
+1. Copy the file. DO NOT move, be careful to copy "ni-frc-2020-game-tools_19.0_online.exe" from Google Drive "Downloads/2020/" folder to local download folder.
 
-1b. Run "ni-frc-2020-game-tools_19.0_online.exe"
+* Run "ni-frc-2020-game-tools_19.0_online.exe"
 
-1c. "User Account Control" dialog. Click yes.
+* "User Account Control" dialog. Click yes.
 
-1d. "NI Package Manager" dialog. 
+1."NI Package Manager" dialog. 
 
-1d1. select the "I accept..." radio button. Click "Next".
+* select the "I accept..." radio button. Click "Next".
 
-1d2. ensure "Disable Windows fast startup" is checked. Click "Next".
+* ensure "Disable Windows fast startup" is checked. Click "Next".
 
-1d3. "Review...". Click "Next".
+*  "Review...". Click "Next".
 
-1e. "Installing FRC Game Tools". 
+1. "Installing FRC Game Tools". 
 
-1e1. Ensure "NI Certificates Installer" is checked. Click "Next".
+* Ensure "NI Certificates Installer" is checked. Click "Next".
 
-1e2. "You must accept the license...". Select the "I accept..." radio button. Click "Next".
+* "You must accept the license...". Select the "I accept..." radio button. Click "Next".
 
-1e2. "Review the following...". Click "Next".
+* "Review the following...". Click "Next".
 
-1f. "NI Licensing Wizard" dialog.
+1. "NI Licensing Wizard" dialog.
 
-1f1. Click "jtechau@gmail.com" and click "Log out".
+* Click "jtechau@gmail.com" and click "Log out".
 
-1f2. "NI User Account" dialog.  Email: 1388programming@gmail.com  Password: Team1388   and click "Login"
+* "NI User Account" dialog.  Email: 1388programming@gmail.com  Password: Team1388   and click "Login"
 
-1f3. Serial Number: B04P86750
+* Serial Number: B04P86750
 
-1f4. Click "Activate"
+* Click "Activate"
 
-1f5. Click "Next"
+* Click "Next"
 
-1f6. Click "Close"
+* Click "Close"
 
-1g. "Installing FRC Game Tools" dialog. click "Reboot Now".
+1. "Installing FRC Game Tools" dialog. click "Reboot Now".
 
 
 
