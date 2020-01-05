@@ -107,3 +107,12 @@ Install "ni-frc-2020-game-tools_19.0_online.exe".
       * click "Execute Install"
 
    * "Finished! Use Desktop Icon to Open VS Code". click "OK"
+
+---
+# CTRE Phoenix Framework
+
+Install `CTRE Phoenix Framework v5.17.3.1.exe`
+
+1. Run `CTRE Phoenix Framework v5.17.3.1.exe` from google drive downloads folder
+1. Ensure only roboRIO-FRC -> C++/Java is checked.
+1. Agree to all licenses and wait for install to complete.
