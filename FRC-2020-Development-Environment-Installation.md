@@ -5,6 +5,7 @@ Components:
 * [TortoiseGit](#tortoisegit)
 * [NI FRC 2020 Game Tools](#ni-FRC-2020-Game-Tools)
 * [WPILibInstaller](#WPILibInstaller) for Java and C++
+* [CTRE Phoenix Framework])(#ctre-phoenix-framework)
 
 
 # Git For Windows
