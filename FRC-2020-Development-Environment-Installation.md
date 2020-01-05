@@ -3,10 +3,9 @@ These are the steps to follow to install the FRC 2020 development environment.
 Components:
 * [Git for Windows](#git-for-windows)
 * [TortoiseGit](#tortoisegit)
-* [NI FRC 2020 Game Tools)](#ni-FRC-2020-Game-Tools)
-* [Development tools](#development-tools) for Java and C++
-* [Vendor Libraries](#vendor-libraries)
-* [Building robot code](#building-robot-code)
+* [NI FRC 2020 Game Tools](#ni-FRC-2020-Game-Tools)
+* [WPILibInstaller](#WPILibInstaller) for Java and C++
+
 
 # Git For Windows
 
@@ -56,72 +55,55 @@ Email: programming@eaglerobotics.com <br/>
 
 
 ***
+# NI FRC 2020 Game Tools
 
-NOTE: being edited from here down...
-
-
-#ni-FRC-2020-Game-Tools
-
-Install "ni-frc-2020-game-tools_19.0_online.exe" 
+Install "ni-frc-2020-game-tools_19.0_online.exe".
 
 1. Copy the file. DO NOT move, be careful to copy "ni-frc-2020-game-tools_19.0_online.exe" from Google Drive "Downloads/2020/" folder to local download folder.
+   * Run "ni-frc-2020-game-tools_19.0_online.exe"
+   * "User Account Control" dialog. Click yes.
 
-* Run "ni-frc-2020-game-tools_19.0_online.exe"
-
-* "User Account Control" dialog. Click yes.
-
-1."NI Package Manager" dialog. 
-
-* select the "I accept..." radio button. Click "Next".
-
-* ensure "Disable Windows fast startup" is checked. Click "Next".
-
-*  "Review...". Click "Next".
+1. "NI Package Manager" dialog. 
+   * select the "I accept..." radio button. Click "Next".
+   * ensure "Disable Windows fast startup" is checked. Click "Next".
+   * "Review...". Click "Next".
 
 1. "Installing FRC Game Tools". 
+   * Ensure "NI Certificates Installer" is checked. Click "Next".
 
-* Ensure "NI Certificates Installer" is checked. Click "Next".
+   * "You must accept the license...". Select the "I accept..." radio button. Click "Next".
 
-* "You must accept the license...". Select the "I accept..." radio button. Click "Next".
-
-* "Review the following...". Click "Next".
+   * "Review the following...". Click "Next".
 
 1. "NI Licensing Wizard" dialog.
+   * Click "jtechau@gmail.com" and click "Log out".
 
-* Click "jtechau@gmail.com" and click "Log out".
+   * "NI User Account" dialog.  Email: 1388programming@gmail.com  Password: Team1388   and click "Login"
 
-* "NI User Account" dialog.  Email: 1388programming@gmail.com  Password: Team1388   and click "Login"
+   * Serial Number: B04P86750
 
-* Serial Number: B04P86750
+   * Click "Activate"
 
-* Click "Activate"
+   * Click "Next"
 
-* Click "Next"
-
-* Click "Close"
+   * Click "Close"
 
 1. "Installing FRC Game Tools" dialog. click "Reboot Now".
 
+***
+# WPILibInstaller
 
-
-
-
-
-2. DO NOT move, be careful to copy "WPILibInstaller_Windows64-2020.1.2.zip" from Google Drive "Downloads/2020/" folder 
-to local download folder.
-
-2a. Right click on local download folder only and click "ExtractAll"
+1. Copy the file. DO NOT move, be careful to copy "WPILibInstaller_Windows64-2020.1.2.zip" from Google Drive "Downloads/2020/" folder to local download folder.
+   * Right click on local download folder only and click "ExtractAll"
  
-2. Run "WPILibInstaller_Windows64-2020.1.2.exe"
+   * Run "WPILibInstaller_Windows64-2020.1.2.exe"
 
-2a. If Windows Defender warns you, click ?"" then click ?"Install anyway"
+   * If Windows Defender warns you, click ?"" then click ?"Install anyway"
 
-2b. "AdminChecker" dialog. click "Current User"
+   * "AdminChecker" dialog. click "Current User"
 
-2c. "WPILib Installer" dialog.  
+   * "WPILib Installer" dialog.  
+      * "Select/Download VS Code" and from "Selector" dialog, click "Download".
+      * click "Execute Install"
 
-2c1. "Select/Download VS Code" and from "Selector" dialog, click "Download".
-
-2c2. click "Execute Install"
-
-2d. "Finished! Use Desktop Icon to Open VS Code". click "OK"
+   * "Finished! Use Desktop Icon to Open VS Code". click "OK"
