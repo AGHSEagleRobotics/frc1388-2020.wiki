@@ -6,7 +6,7 @@ Components:
 * [NI FRC 2020 Game Tools](#ni-FRC-2020-Game-Tools)
 * [WPILibInstaller](#WPILibInstaller) for Java and C++
 * [CTRE Phoenix Framework](#ctre-phoenix-framework)
-* [Installing VS code Library for WPILib and CTRE](#Install-VS-Code)
+* [Installing VS code Library for WPILib and CTRE](#Install-VS-Code-Libraries)
 
 
 # Git For Windows
