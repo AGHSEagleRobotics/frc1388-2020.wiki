@@ -6,6 +6,7 @@ Components:
 * [NI FRC 2020 Game Tools](#ni-FRC-2020-Game-Tools)
 * [WPILibInstaller](#WPILibInstaller) for Java and C++
 * [CTRE Phoenix Framework](#ctre-phoenix-framework)
+* [Installing VS code Library for WPILib and CTRE](#Install-VS-Code)
 
 
 # Git For Windows
@@ -118,3 +119,13 @@ Install `CTRE Phoenix Framework v5.17.3.1.exe`
 1. Run `CTRE Phoenix Framework v5.17.3.1.exe` from google drive downloads folder
 1. Ensure only roboRIO-FRC -> C++/Java is checked.
 1. Agree to all licenses and wait for install to complete.
+
+---
+# Install VS Code Libraries
+
+Installing the Library for CRTE and WPILib 
+1. In VS Code, press the WPILib Command Palette
+1. Select Manage Vendor Libraries
+1. Select Install new Library (Offline) 
+1. Click Both WPILib and CRTE libraries
+1. Hit ENTER and pat yourself on the back
