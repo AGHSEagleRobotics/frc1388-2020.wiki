@@ -7,6 +7,7 @@ Components:
 * [WPILibInstaller](#WPILibInstaller) for Java and C++
 * [CTRE Phoenix Framework](#ctre-phoenix-framework)
 * [Installing VS code Library for WPILib and CTRE](#Install-VS-Code-Libraries)
+* [Updating WPILib](#updating-wpilib)
 
 
 # Git For Windows
@@ -129,3 +130,16 @@ Installing the Library for CRTE and WPILib
 1. Select Install new Library (Offline) 
 1. Click Both WPILib and CRTE libraries
 1. Hit ENTER and pat yourself on the back
+
+
+# Updating WPILib
+
+Updating the installed version of WPILib to the latest 2020 version
+
+1. Extract the latest `WPILibInstaller_Windows64-2020.*.zip` file (`WPILibInstaller_Windows64-2020.2.2.zip` at time of writing) to the Desktop
+1. Run the `WPILibInstaller_Windows64-2020.*.exe` on your desktop
+1. Choose "Current User"
+1. Do **NOT** select a VSCode installer as we already have VSCode installed.
+1. Click "Execute" and wait for completion
+1. Close VSCode and re-open it.
+1. VSCode will recommend that you run a build. Click yes and ensure that the build completes.
