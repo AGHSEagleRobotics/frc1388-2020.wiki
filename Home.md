@@ -1,5 +1,14 @@
 # Welcome to the frc1388-2020 wiki!
 
+## 2020 Eagle Robotics Design Docs
+#### Google Sheets
+* [Robot Controls 2020](https://docs.google.com/spreadsheets/d/1pkqdOx0-VxoiiOE8XYEc4CIAObG-QFev8t9SBqPyfj4/edit?usp=sharing)
+* [Ball handler Design Notes](https://docs.google.com/spreadsheets/d/1eACPdp9nkMwFpNjj2hNo8P_xBc6Qt9OG5B2PftlRago/edit?usp=sharing)
+* [Climber Design Notes](https://docs.google.com/spreadsheets/d/1TohbGAGrtkOIWXtcWh8j3jxuC6isSCsHUCa01UMSmvA/edit?usp=sharing)
+* [Color Arm Design Notes](https://docs.google.com/spreadsheets/d/1dqAmGxaVGVrFxDBaRsLhr6iEbZ1P9k7isnLCc88dKss/edit?usp=sharing)
+* [Color Wheel Pseudo Code](https://docs.google.com/spreadsheets/d/1YCWj98b3S7yHZllQIVT9lLhDMzzDoEu1tQDM7F3Uub4/edit?usp=sharing)
+
+
 ## Game Manual
 
 This is the decrypted game manual. Use it as a source of truth for any question you may have. If you are considering a strategy and it is not explicitly forbidden by the game rules, then you are free to pursue that strategy.
