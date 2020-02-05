@@ -9,10 +9,11 @@
 * [Ball handler Design Notes](https://docs.google.com/spreadsheets/d/1eACPdp9nkMwFpNjj2hNo8P_xBc6Qt9OG5B2PftlRago/edit?usp=sharing)
 * [Ball Carrying Mechanism](https://drive.google.com/open?id=1uF7Tfa9lYqhu6lk99Roy2Gg-Bff6o-6ak2pQT7-p0sg)
 * [Climber Design Notes](https://docs.google.com/spreadsheets/d/1TohbGAGrtkOIWXtcWh8j3jxuC6isSCsHUCa01UMSmvA/edit?usp=sharing)
-* [Climber Notes](https://drive.google.com/open?id=1tthOl3nKUai4JlkTahsRwHV7oHF0Rp3k8YIBUO3oXC0)
 * [Color Arm Design Notes](https://docs.google.com/spreadsheets/d/1dqAmGxaVGVrFxDBaRsLhr6iEbZ1P9k7isnLCc88dKss/edit?usp=sharing)
 * [Color Wheel Pseudo Code](https://docs.google.com/spreadsheets/d/1YCWj98b3S7yHZllQIVT9lLhDMzzDoEu1tQDM7F3Uub4/edit?usp=sharing)
 * [Color Readings](https://docs.google.com/spreadsheets/d/1bM88oyenGYU11PexXx51mCqdoNbCtiqyCqBiZzOno9A/edit?usp=sharing)
+####Abandoned (delete?)
+* [Climber Notes](https://drive.google.com/open?id=1tthOl3nKUai4JlkTahsRwHV7oHF0Rp3k8YIBUO3oXC0)
 
 ## Game Manual
 
