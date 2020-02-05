@@ -3,11 +3,12 @@
 ## 2020 Eagle Robotics Design Docs
 #### Google Sheets
 * [Robot Controls 2020](https://docs.google.com/spreadsheets/d/1pkqdOx0-VxoiiOE8XYEc4CIAObG-QFev8t9SBqPyfj4/edit?usp=sharing)
+* [Robot Map 2020](https://docs.google.com/spreadsheets/d/1-_TZ13xsfVZVFzq8rJBhIH7Ht_RBKVlgj4VI8T67ISo/edit?usp=sharing)
 * [Ball handler Design Notes](https://docs.google.com/spreadsheets/d/1eACPdp9nkMwFpNjj2hNo8P_xBc6Qt9OG5B2PftlRago/edit?usp=sharing)
 * [Climber Design Notes](https://docs.google.com/spreadsheets/d/1TohbGAGrtkOIWXtcWh8j3jxuC6isSCsHUCa01UMSmvA/edit?usp=sharing)
 * [Color Arm Design Notes](https://docs.google.com/spreadsheets/d/1dqAmGxaVGVrFxDBaRsLhr6iEbZ1P9k7isnLCc88dKss/edit?usp=sharing)
 * [Color Wheel Pseudo Code](https://docs.google.com/spreadsheets/d/1YCWj98b3S7yHZllQIVT9lLhDMzzDoEu1tQDM7F3Uub4/edit?usp=sharing)
-
+* [Color Readings](https://docs.google.com/spreadsheets/d/1bM88oyenGYU11PexXx51mCqdoNbCtiqyCqBiZzOno9A/edit?usp=sharing)
 
 ## Game Manual
 
