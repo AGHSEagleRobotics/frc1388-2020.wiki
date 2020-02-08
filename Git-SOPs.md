@@ -11,6 +11,7 @@ An easy way to open the project in Windows Explorer is to right click on any fil
 
 # Committing your code
 
+1. SAVE YOUR CODE
 1. Open the project in Windows Explorer
 1. Ensure you are **not** on master (never commit to master without first asking a mentor for permission)
 1. Right click on empty space in Windows Explorer
