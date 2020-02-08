@@ -48,6 +48,8 @@ Periodically, you should get the latest changes from master included into your b
 1. Right click and under `TortoiseGit`, choose `Merge`
 1. From the Branch drop-down, choose `master`
 1. Leave all the other fields unchanged (especially the `Merge Message` field) and click `Ok`
+1. Right click and run `Git Push...`
+1. Leave all fields untouched (unless directed otherwise by a mentor) and click `Ok`
 
 # Merging your changes into master
 
