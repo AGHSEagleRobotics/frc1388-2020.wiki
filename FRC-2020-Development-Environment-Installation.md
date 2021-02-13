@@ -78,6 +78,7 @@ Install "ni-frc-2020-game-tools_19.0_offline.zip".
    * "NI User Account" dialog.  Email: 1388programming@gmail.com  Password: Team1388   and click "Login"
    * Serial Number: B04P86750 (2020)
    * Serial Number: B05P02206 (2021)
+     * If [updating from 2020](https://docs.wpilib.org/en/stable/docs/yearly-overview/relicensing-labview.html), just locate the NI License Manager, click Local Licenses, Deactivate the software and reactivate wih the new license key.
    * Click "Activate"
    * Click "Next"
    * Click "Close"
