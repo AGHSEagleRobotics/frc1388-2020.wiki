@@ -53,10 +53,6 @@ Name: Team1388 <br/>
 Email: programming@eaglerobotics.com <br/>
 *(Note: You should **always** check `Set author` and use your own email address when committing. This user information is a default value, which is required by Git.)*
 
-
-
-
-
 ***
 # NI FRC 2020 Game Tools
 
@@ -74,22 +70,16 @@ Install "ni-frc-2020-game-tools_19.0_offline.zip".
 
 1. "Installing FRC Game Tools". 
    * Ensure "NI Certificates Installer" is checked. Click "Next".
-
    * "You must accept the license...". Select the "I accept..." radio button. Click "Next".
-
    * "Review the following...". Click "Next".
 
 1. "NI Licensing Wizard" dialog.
    * Click "jtechau@gmail.com" and click "Log out".
-
    * "NI User Account" dialog.  Email: 1388programming@gmail.com  Password: Team1388   and click "Login"
-
-   * Serial Number: B04P86750
-
+   * Serial Number: B04P86750 (2020)
+   * Serial Number: B05P02206 (2021)
    * Click "Activate"
-
    * Click "Next"
-
    * Click "Close"
 
 1. "Installing FRC Game Tools" dialog. click "Reboot Now".
@@ -99,17 +89,12 @@ Install "ni-frc-2020-game-tools_19.0_offline.zip".
 
 1. Copy the file. DO NOT move, be careful to copy "WPILibInstaller_Windows64-2020.1.2.zip" from Google Drive "Downloads/2020/" folder to local download folder.
    * Right click on local download folder only and click "ExtractAll"
- 
    * Run "WPILibInstaller_Windows64-2020.1.2.exe"
-
    * If Windows Defender warns you, click ?"" then click ?"Install anyway"
-
    * "AdminChecker" dialog. click "Current User"
-
    * "WPILib Installer" dialog.  
       * "Select/Download VS Code" and from "Selector" dialog, click "Download".
       * click "Execute Install"
-
    * "Finished! Use Desktop Icon to Open VS Code". click "OK"
 
 ---
