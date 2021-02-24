@@ -56,12 +56,19 @@ Email: programming@eaglerobotics.com <br/>
 ***
 # NI FRC 2020 Game Tools
 
-Install "ni-frc-2020-game-tools_19.0_offline.zip".
+Install the latest "ni-frc-202x-game-tools_xxxx_offline.xxx".
 
-1. Copy the file. DO NOT move, be careful to copy "ni-frc-2020-game-tools_19.0_offline.zip" from Google Drive "Downloads/2020/" folder to local download folder.
-   * Extract contents of "ni-frc-2020-game-tools_19.0_offline.zip"
-   * Run "Install.exe"
-   * "User Account Control" dialog. Click yes.
+1. Run the installer.
+   * **2020**
+     * Copy the file. DO NOT move, be careful to copy "ni-frc-2020-game-tools_xxx_offline.zip" from Google Drive "Downloads/2020/" folder to local download folder.
+     * Extract contents of "ni-frc-2020-game-tools_19.0_offline.zip"
+     * Run "Install.exe"
+     * "User Account Control" dialog. Click yes.
+   * **2021**
+     * Copy the file. DO NOT move, be careful to copy "ni-frc-2020-game-tools_xxx_offline.iso" from Google Drive "Downloads/2020/" folder to local download folder.
+     * Open the .iso file.  You do not need to copy and extract this file, as an .iso file will open as a folder on Windows 10.
+     * Run "Install.exe"
+     * "User Account Control" dialog. Click yes.
 
 1. "NI Package Manager" dialog. 
    * select the "I accept..." radio button. Click "Next".
