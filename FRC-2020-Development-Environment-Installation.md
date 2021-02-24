@@ -62,13 +62,11 @@ Install the latest "ni-frc-202x-game-tools_xxxx_offline.xxx".
    * **2020**
      * Copy the file. DO NOT move, be careful to copy "ni-frc-2020-game-tools_xxx_offline.zip" from Google Drive "Downloads/2020/" folder to local download folder.
      * Extract contents of "ni-frc-2020-game-tools_19.0_offline.zip"
-     * Run "Install.exe"
-     * "User Account Control" dialog. Click yes.
    * **2021**
      * Copy the file. DO NOT move, be careful to copy "ni-frc-2020-game-tools_xxx_offline.iso" from Google Drive "Downloads/2020/" folder to local download folder.
-     * Open the .iso file.  You do not need to copy and extract this file, as an .iso file will open as a folder on Windows 10.
-     * Run "Install.exe"
-     * "User Account Control" dialog. Click yes.
+     * Open the .iso file.  You do not need to extract this file, as an .iso file will open as a folder on Windows 10.
+   * Run "Install.exe"
+   * "User Account Control" dialog. Click yes.
 
 1. "NI Package Manager" dialog. 
    * select the "I accept..." radio button. Click "Next".
@@ -94,14 +92,21 @@ Install the latest "ni-frc-202x-game-tools_xxxx_offline.xxx".
 ***
 # WPILibInstaller
 
-1. Copy the file. DO NOT move, be careful to copy "WPILibInstaller_Windows64-2020.1.2.zip" from Google Drive "Downloads/2020/" folder to local download folder.
-   * Right click on local download folder only and click "ExtractAll"
+   * Copy the file. DO NOT move, be careful to copy "WPILibInstaller_Windows64-202x.x.x.xxx" from Google Drive "Downloads/2020/" folder to local download folder.
+   * **2020**
+     * Right click on local download folder only and click "ExtractAll"
+   * **2021**
+     * Open the .iso file.  You do not need to extract this file, as an .iso file will open as a folder on Windows 10.
    * Run "WPILibInstaller_Windows64-2020.1.2.exe"
    * If Windows Defender warns you, click ?"" then click ?"Install anyway"
    * "AdminChecker" dialog. click "Current User"
-   * "WPILib Installer" dialog.  
-      * "Select/Download VS Code" and from "Selector" dialog, click "Download".
-      * click "Execute Install"
+   * "WPILib Installer" dialog.
+      * **2020**
+        * "Select/Download VS Code" and from "Selector" dialog, click "Download".
+        * click "Execute Install"
+      * **2021**
+        * "Download VS Code for Single Install"; when "Valid VS Code Selected" appears, click "Next".
+        * click "Install for all Users"
    * "Finished! Use Desktop Icon to Open VS Code". click "OK"
 
 ---
